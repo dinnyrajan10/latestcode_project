@@ -1,0 +1,1537 @@
+[12:52:11] ============================================================
+[12:52:11] IDM-VTON Function Called
+[12:52:11] API Key found: True
+[12:52:11] API Key prefix: r8_UJltFgxYj10u...
+[12:52:11] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[12:52:11] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[12:52:11] Category: upper_body
+[12:52:11] Replicate client created
+[12:52:11] Opening files...
+[12:52:11] Files opened, calling Replicate API...
+[12:52:11] Model: lucataco/kolors-virtual-try-on
+[12:52:19] ERROR: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+[12:52:19] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 740, in replicate_idm_vton_tryon
+    output = client.run(
+        "lucataco/kolors-virtual-try-on",
+    ...<5 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 405, in create
+    resp = self._client._request("POST", path, json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+
+[12:53:44] ============================================================
+[12:53:44] IDM-VTON Function Called
+[12:53:44] API Key found: True
+[12:53:44] API Key prefix: r8_UJltFgxYj10u...
+[12:53:44] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[12:53:44] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[12:53:44] Category: upper_body
+[12:53:44] Replicate client created
+[12:53:44] Opening files...
+[12:53:44] Files opened, calling Replicate API...
+[12:53:44] Model: lucataco/kolors-virtual-try-on
+[12:53:49] ERROR: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+[12:53:49] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 740, in replicate_idm_vton_tryon
+    output = client.run(
+        "lucataco/kolors-virtual-try-on",
+    ...<5 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 405, in create
+    resp = self._client._request("POST", path, json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+
+[13:15:40] ============================================================
+[13:15:40] IDM-VTON Function Called
+[13:15:40] API Key found: True
+[13:15:40] API Key prefix: r8_UJltFgxYj10u...
+[13:15:40] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[13:15:40] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[13:15:40] Category: upper_body
+[13:15:40] Replicate client created
+[13:15:40] Opening files...
+[13:15:40] Files opened, calling Replicate API...
+[13:15:40] Model: lucataco/kolors-virtual-try-on
+[13:15:48] ERROR: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+[13:15:48] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "lucataco/kolors-virtual-try-on",
+    ...<5 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 405, in create
+    resp = self._client._request("POST", path, json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+
+[13:18:00] ============================================================
+[13:18:00] IDM-VTON Function Called
+[13:18:00] API Key found: True
+[13:18:00] API Key prefix: r8_UJltFgxYj10u...
+[13:18:00] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[13:18:00] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[13:18:00] Category: upper_body
+[13:18:00] Replicate client created
+[13:18:00] Opening files...
+[13:18:00] Files opened, calling Replicate API...
+[13:18:00] Model: lucataco/kolors-virtual-try-on
+[13:18:05] ERROR: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+[13:18:05] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "lucataco/kolors-virtual-try-on",
+    ...<5 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 405, in create
+    resp = self._client._request("POST", path, json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+
+[19:17:42] ============================================================
+[19:17:42] IDM-VTON Function Called
+[19:17:42] API Key found: True
+[19:17:42] API Key prefix: r8_UJltFgxYj10u...
+[19:17:42] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[19:17:42] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[19:17:42] Category: upper_body
+[19:17:42] Replicate client created
+[19:17:42] Opening files...
+[19:17:42] Files opened, calling Replicate API...
+[19:17:42] Model: lucataco/kolors-virtual-try-on
+[19:17:44] ERROR: ReplicateError Details:
+status: 401
+detail: Invalid token
+[19:17:45] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "lucataco/kolors-virtual-try-on",
+    ...<5 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 397, in create
+    input = encode_json(
+        input,
+        client=self._client,
+        file_encoding_strategy=file_encoding_strategy,
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\helpers.py", line 36, in encode_json
+    key: encode_json(value, client, file_encoding_strategy)
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\helpers.py", line 47, in encode_json
+    return client.files.create(obj).urls["get"]
+           ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\file.py", line 83, in create
+    resp = self._client._request(
+        "POST", "/v1/files", timeout=None, **_create_file_params(file, **params)
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 401
+detail: Invalid token
+
+[19:26:27] ============================================================
+[19:26:27] IDM-VTON Function Called
+[19:26:27] API Key found: True
+[19:26:27] API Key prefix: r8_UJltFgxYj10u...
+[19:26:27] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[19:26:27] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[19:26:27] Category: upper_body
+[19:26:27] Replicate client created
+[19:26:27] Opening files...
+[19:26:27] Files opened, calling Replicate API...
+[19:26:27] Model: lucataco/kolors-virtual-try-on
+[19:26:29] ERROR: ReplicateError Details:
+status: 401
+detail: Invalid token
+[19:26:29] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "lucataco/kolors-virtual-try-on",
+    ...<5 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 397, in create
+    input = encode_json(
+        input,
+        client=self._client,
+        file_encoding_strategy=file_encoding_strategy,
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\helpers.py", line 36, in encode_json
+    key: encode_json(value, client, file_encoding_strategy)
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\helpers.py", line 47, in encode_json
+    return client.files.create(obj).urls["get"]
+           ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\file.py", line 83, in create
+    resp = self._client._request(
+        "POST", "/v1/files", timeout=None, **_create_file_params(file, **params)
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 401
+detail: Invalid token
+
+[19:26:32] ============================================================
+[19:26:32] IDM-VTON Function Called
+[19:26:32] API Key found: True
+[19:26:32] API Key prefix: r8_UJltFgxYj10u...
+[19:26:32] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[19:26:32] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[19:26:32] Category: upper_body
+[19:26:32] Replicate client created
+[19:26:32] Opening files...
+[19:26:32] Files opened, calling Replicate API...
+[19:26:32] Model: lucataco/kolors-virtual-try-on
+[19:26:33] ERROR: ReplicateError Details:
+status: 401
+detail: Invalid token
+[19:26:33] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "lucataco/kolors-virtual-try-on",
+    ...<5 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 397, in create
+    input = encode_json(
+        input,
+        client=self._client,
+        file_encoding_strategy=file_encoding_strategy,
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\helpers.py", line 36, in encode_json
+    key: encode_json(value, client, file_encoding_strategy)
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\helpers.py", line 47, in encode_json
+    return client.files.create(obj).urls["get"]
+           ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\file.py", line 83, in create
+    resp = self._client._request(
+        "POST", "/v1/files", timeout=None, **_create_file_params(file, **params)
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 401
+detail: Invalid token
+
+[19:26:36] ============================================================
+[19:26:36] IDM-VTON Function Called
+[19:26:36] API Key found: True
+[19:26:36] API Key prefix: r8_UJltFgxYj10u...
+[19:26:36] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[19:26:36] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[19:26:36] Category: upper_body
+[19:26:36] Replicate client created
+[19:26:36] Opening files...
+[19:26:36] Files opened, calling Replicate API...
+[19:26:36] Model: lucataco/kolors-virtual-try-on
+[19:26:37] ERROR: ReplicateError Details:
+status: 401
+detail: Invalid token
+[19:26:37] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "lucataco/kolors-virtual-try-on",
+    ...<5 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 397, in create
+    input = encode_json(
+        input,
+        client=self._client,
+        file_encoding_strategy=file_encoding_strategy,
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\helpers.py", line 36, in encode_json
+    key: encode_json(value, client, file_encoding_strategy)
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\helpers.py", line 47, in encode_json
+    return client.files.create(obj).urls["get"]
+           ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\file.py", line 83, in create
+    resp = self._client._request(
+        "POST", "/v1/files", timeout=None, **_create_file_params(file, **params)
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 401
+detail: Invalid token
+
+[19:26:42] ============================================================
+[19:26:42] IDM-VTON Function Called
+[19:26:42] API Key found: True
+[19:26:42] API Key prefix: r8_UJltFgxYj10u...
+[19:26:42] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[19:26:42] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[19:26:42] Category: upper_body
+[19:26:42] Replicate client created
+[19:26:42] Opening files...
+[19:26:42] Files opened, calling Replicate API...
+[19:26:42] Model: lucataco/kolors-virtual-try-on
+[19:26:43] ERROR: ReplicateError Details:
+status: 401
+detail: Invalid token
+[19:26:43] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "lucataco/kolors-virtual-try-on",
+    ...<5 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 397, in create
+    input = encode_json(
+        input,
+        client=self._client,
+        file_encoding_strategy=file_encoding_strategy,
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\helpers.py", line 36, in encode_json
+    key: encode_json(value, client, file_encoding_strategy)
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\helpers.py", line 47, in encode_json
+    return client.files.create(obj).urls["get"]
+           ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\file.py", line 83, in create
+    resp = self._client._request(
+        "POST", "/v1/files", timeout=None, **_create_file_params(file, **params)
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 401
+detail: Invalid token
+
+[19:33:43] ============================================================
+[19:33:43] IDM-VTON Function Called
+[19:33:43] API Key found: True
+[19:33:43] API Key prefix: r8_E80JdnpXGKIZ...
+[19:33:43] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[19:33:43] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[19:33:43] Category: upper_body
+[19:33:43] Replicate client created
+[19:33:43] Opening files...
+[19:33:43] Files opened, calling Replicate API...
+[19:33:43] Model: lucataco/kolors-virtual-try-on
+[19:33:50] ERROR: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+[19:33:50] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "lucataco/kolors-virtual-try-on",
+    ...<5 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 405, in create
+    resp = self._client._request("POST", path, json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+
+[19:40:41] ============================================================
+[19:40:41] IDM-VTON Function Called
+[19:40:41] API Key found: True
+[19:40:41] API Key prefix: r8_E80JdnpXGKIZ...
+[19:40:41] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[19:40:41] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[19:40:41] Category: upper_body
+[19:40:41] Replicate client created
+[19:40:41] Opening files...
+[19:40:41] Files opened, calling Replicate API...
+[19:40:41] Model: lucataco/kolors-virtual-try-on
+[19:40:49] ERROR: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+[19:40:49] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "lucataco/kolors-virtual-try-on",
+    ...<5 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 405, in create
+    resp = self._client._request("POST", path, json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+
+[19:43:19] ============================================================
+[19:43:19] IDM-VTON Function Called
+[19:43:19] API Key found: True
+[19:43:19] API Key prefix: r8_29lFLSsdTgPL...
+[19:43:19] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[19:43:19] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[19:43:19] Category: upper_body
+[19:43:19] Replicate client created
+[19:43:19] Opening files...
+[19:43:19] Files opened, calling Replicate API...
+[19:43:19] Model: yisol/idm-vton
+[19:43:25] ERROR: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+[19:43:26] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "yisol/idm-vton",
+    ...<4 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 405, in create
+    resp = self._client._request("POST", path, json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+
+[19:44:47] ============================================================
+[19:44:47] IDM-VTON Function Called
+[19:44:47] API Key found: True
+[19:44:47] API Key prefix: r8_29lFLSsdTgPL...
+[19:44:47] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[19:44:47] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[19:44:47] Category: upper_body
+[19:44:47] Replicate client created
+[19:44:47] Opening files...
+[19:44:47] Files opened, calling Replicate API...
+[19:44:47] Model: cuuupid/idm-vton
+[19:44:55] ERROR: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+[19:44:55] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "cuuupid/idm-vton",
+    ...<6 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 405, in create
+    resp = self._client._request("POST", path, json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+
+[19:47:44] ============================================================
+[19:47:44] IDM-VTON Function Called
+[19:47:44] API Key found: True
+[19:47:44] API Key prefix: r8_29lFLSsdTgPL...
+[19:47:44] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[19:47:44] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[19:47:44] Category: upper_body
+[19:47:44] Replicate client created
+[19:47:44] Opening files...
+[19:47:44] Files opened, calling Replicate API...
+[19:47:44] Model: viktorfa/ootdiffusion
+[19:47:52] ERROR: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+[19:47:52] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "viktorfa/ootdiffusion",
+    ...<4 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 405, in create
+    resp = self._client._request("POST", path, json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+
+[19:52:10] ============================================================
+[19:52:10] IDM-VTON Function Called
+[19:52:10] API Key found: True
+[19:52:10] API Key prefix: r8_29lFLSsdTgPL...
+[19:52:10] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[19:52:10] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[19:52:10] Category: upper_body
+[19:52:10] Replicate client created
+[19:52:10] Opening files...
+[19:52:10] Files opened, calling Replicate API...
+[19:52:10] Model: viktorfa/ootdiffusion
+[19:52:17] ERROR: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+[19:52:17] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "viktorfa/ootdiffusion",
+    ...<4 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 405, in create
+    resp = self._client._request("POST", path, json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+
+[19:54:31] ============================================================
+[19:54:31] IDM-VTON Function Called
+[19:54:31] API Key found: True
+[19:54:31] API Key prefix: r8_29lFLSsdTgPL...
+[19:54:31] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[19:54:31] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[19:54:31] Category: upper_body
+[19:54:31] Replicate client created
+[19:54:31] Opening files...
+[19:54:31] Files opened, calling Replicate API...
+[19:54:31] Model: fofr/oot-diffusion
+[19:54:37] ERROR: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+[19:54:37] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "fofr/oot-diffusion",
+    ...<4 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 405, in create
+    resp = self._client._request("POST", path, json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+
+[19:56:59] ============================================================
+[19:56:59] IDM-VTON Function Called
+[19:56:59] API Key found: True
+[19:56:59] API Key prefix: r8_29lFLSsdTgPL...
+[19:56:59] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[19:56:59] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[19:56:59] Category: upper_body
+[19:56:59] Replicate client created
+[19:56:59] Opening files...
+[19:56:59] Files opened, calling Replicate API...
+[19:56:59] Model: tencentarc/oot-diffusion
+[19:57:06] ERROR: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+[19:57:06] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "tencentarc/oot-diffusion",
+    ...<4 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 405, in create
+    resp = self._client._request("POST", path, json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+
+[20:00:29] ============================================================
+[20:00:29] IDM-VTON Function Called
+[20:00:29] API Key found: True
+[20:00:29] API Key prefix: r8_29lFLSsdTgPL...
+[20:00:29] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[20:00:29] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[20:00:29] Category: upper_body
+[20:00:29] Replicate client created
+[20:00:29] Opening files...
+[20:00:29] Files opened, calling Replicate API...
+[20:00:29] Model: stability-ai/sdxl
+[20:00:34] ERROR: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+[20:00:35] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 753, in replicate_idm_vton_tryon
+    output = client.run(
+        "stability-ai/sdxl",
+    ...<8 lines>...
+        }
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 50, in run
+    prediction = client.models.predictions.create(
+        model=(owner, name), input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\model.py", line 405, in create
+    resp = self._client._request("POST", path, json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+status: 404
+detail: The requested resource could not be found.
+
+[20:10:42] ============================================================
+[20:10:42] IDM-VTON Function Called
+[20:10:42] API Key found: True
+[20:10:42] API Key prefix: r8_29lFLSsdTgPL...
+[20:10:42] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[20:10:42] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[20:10:42] Category: upper_body
+[20:10:42] Replicate client created
+[20:10:42] Opening files...
+[20:10:42] Files opened, calling Replicate API...
+[20:10:42] Model: prunaai/z-image-turbo
+[20:10:45] Output received: <class 'replicate.helpers.FileOutput'>
+[20:10:45] Output value: https://replicate.delivery/xezq/AFVgkE3RcGJSElFY71fPdBRhiW9hADUf3HSgIi68G3csVbwWA/output_42_0.jpeg...
+[20:10:45] Output is bytes/object
+[20:10:46] Got 38017 bytes
+[20:10:46] SUCCESS! Image generated (50692 chars)
+[20:21:15] ============================================================
+[20:21:15] IDM-VTON Function Called
+[20:21:15] API Key found: True
+[20:21:15] API Key prefix: r8_29lFLSsdTgPL...
+[20:21:15] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[20:21:15] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[20:21:15] Category: upper_body
+[20:21:15] Replicate client created
+[20:21:15] Opening files...
+[20:21:15] Files opened, calling Replicate API...
+[20:21:15] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[20:21:40] Output received: <class 'replicate.helpers.FileOutput'>
+[20:21:40] Output value: https://replicate.delivery/yhqm/pkkxM32dXLpENlBnq9N9qaxIhKuGOVpU9JLJD5f9XoT9vNYLA/output.jpg...
+[20:21:40] Output is bytes/object
+[20:21:41] Got 31320 bytes
+[20:21:41] SUCCESS! Image generated (41760 chars)
+[20:22:41] ============================================================
+[20:22:41] IDM-VTON Function Called
+[20:22:41] API Key found: True
+[20:22:41] API Key prefix: r8_29lFLSsdTgPL...
+[20:22:41] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[20:22:41] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[20:22:41] Category: upper_body
+[20:22:41] Replicate client created
+[20:22:41] Opening files...
+[20:22:41] Files opened, calling Replicate API...
+[20:22:41] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[20:23:07] Output received: <class 'replicate.helpers.FileOutput'>
+[20:23:07] Output value: https://replicate.delivery/yhqm/EJcNZ8PW5AKiPJ4Sf2bUkuCqgx3zz8N1AqHNp4Za4n7owNYLA/output.jpg...
+[20:23:07] Output is bytes/object
+[20:23:07] Got 34661 bytes
+[20:23:07] SUCCESS! Image generated (46216 chars)
+[22:18:31] ============================================================
+[22:18:31] IDM-VTON Function Called
+[22:18:31] API Key found: True
+[22:18:31] API Key prefix: r8_29lFLSsdTgPL...
+[22:18:31] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[22:18:31] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[22:18:31] Category: upper_body
+[22:18:31] Replicate client created
+[22:18:31] Opening files...
+[22:18:31] Files opened, calling Replicate API...
+[22:18:31] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[22:18:55] Output received: <class 'replicate.helpers.FileOutput'>
+[22:18:55] Output value: https://replicate.delivery/yhqm/j1W2aGFTgY5VAVe8FWktSp8bu2rFYX8bSbNCdahB1q96mOYLA/output.jpg...
+[22:18:55] Output is bytes/object
+[22:18:56] Got 31341 bytes
+[22:18:56] SUCCESS! Image generated (41788 chars)
+[22:19:30] ============================================================
+[22:19:30] IDM-VTON Function Called
+[22:19:30] API Key found: True
+[22:19:30] API Key prefix: r8_29lFLSsdTgPL...
+[22:19:30] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[22:19:30] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[22:19:30] Category: upper_body
+[22:19:30] Replicate client created
+[22:19:30] Opening files...
+[22:19:30] Files opened, calling Replicate API...
+[22:19:30] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[22:19:54] Output received: <class 'replicate.helpers.FileOutput'>
+[22:19:54] Output value: https://replicate.delivery/yhqm/ZO3D6v7Hrw7GJh56HfanFw91XdKL6m8cQNPU8J4O48UYnOYLA/output.jpg...
+[22:19:54] Output is bytes/object
+[22:19:54] Got 34656 bytes
+[22:19:54] SUCCESS! Image generated (46208 chars)
+[22:26:18] ============================================================
+[22:26:18] IDM-VTON Function Called
+[22:26:18] API Key found: True
+[22:26:18] API Key prefix: r8_29lFLSsdTgPL...
+[22:26:18] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[22:26:18] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[22:26:18] Category: upper_body
+[22:26:18] Replicate client created
+[22:26:18] Opening files...
+[22:26:18] Files opened, calling Replicate API...
+[22:26:18] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[22:26:42] Output received: <class 'replicate.helpers.FileOutput'>
+[22:26:42] Output value: https://replicate.delivery/yhqm/owvhB2FiO7oALFhZCSh0sTRiSAvEHKW6d317yOPxyGGSVHsF/output.jpg...
+[22:26:42] Output is bytes/object
+[22:26:43] Got 34637 bytes
+[22:26:43] SUCCESS! Image generated (46184 chars)
+[23:40:09] ============================================================
+[23:40:09] IDM-VTON Function Called
+[23:40:09] API Key found: True
+[23:40:09] API Key prefix: r8_29lFLSsdTgPL...
+[23:40:09] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[23:40:09] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[23:40:09] Category: upper_body
+[23:40:09] Replicate client created
+[23:40:09] Opening files...
+[23:40:09] Files opened, calling Replicate API...
+[23:40:09] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[23:40:33] Output received: <class 'replicate.helpers.FileOutput'>
+[23:40:33] Output value: https://replicate.delivery/yhqm/fRwcEgOx8k1tDqTmdnEnL9uWLfcJ7KEzfHxlUejOB8Kjp5BbB/output.jpg...
+[23:40:33] Output is bytes/object
+[23:40:34] Got 34927 bytes
+[23:40:34] SUCCESS! Image generated (46572 chars)
+[21:33:05] ============================================================
+[21:33:05] IDM-VTON Function Called
+[21:33:05] API Key found: True
+[21:33:05] API Key prefix: r8_29lFLSsdTgPL...
+[21:33:05] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[21:33:05] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[21:33:05] Category: upper_body
+[21:33:05] Replicate client created
+[21:33:05] Opening files...
+[21:33:05] Files opened, calling Replicate API...
+[21:33:05] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[21:33:32] Output received: <class 'replicate.helpers.FileOutput'>
+[21:33:32] Output value: https://replicate.delivery/yhqm/hduM8LJEf3XvTajMV8nTfO1Ns51cgFVvbgBNfeOkNV2I9aEbB/output.jpg...
+[21:33:32] Output is bytes/object
+[21:33:32] Got 31300 bytes
+[21:33:32] SUCCESS! Image generated (41736 chars)
+[21:35:36] ============================================================
+[21:35:36] IDM-VTON Function Called
+[21:35:36] API Key found: True
+[21:35:36] API Key prefix: r8_29lFLSsdTgPL...
+[21:35:36] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[21:35:36] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[21:35:36] Category: upper_body
+[21:35:36] Replicate client created
+[21:35:36] Opening files...
+[21:35:36] Files opened, calling Replicate API...
+[21:35:36] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[21:36:00] Output received: <class 'replicate.helpers.FileOutput'>
+[21:36:00] Output value: https://replicate.delivery/yhqm/f2VwiI3uErR5WSwXZmevKweKzevOomqOMJPm1rIDrGkbGbEbB/output.jpg...
+[21:36:00] Output is bytes/object
+[21:36:00] Got 31325 bytes
+[21:36:00] SUCCESS! Image generated (41768 chars)
+[21:41:41] ============================================================
+[21:41:41] IDM-VTON Function Called
+[21:41:41] API Key found: True
+[21:41:41] API Key prefix: r8_29lFLSsdTgPL...
+[21:41:41] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[21:41:41] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[21:41:41] Category: upper_body
+[21:41:41] Replicate client created
+[21:41:41] Opening files...
+[21:41:41] Files opened, calling Replicate API...
+[21:41:41] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[21:42:18] Output received: <class 'replicate.helpers.FileOutput'>
+[21:42:18] Output value: https://replicate.delivery/yhqm/al3E3iHuZSZaCh4MqVQdSnDhrAG727BBNjwkJxBIGBF4tRsF/output.jpg...
+[21:42:18] Output is bytes/object
+[21:42:19] Got 31352 bytes
+[21:42:19] SUCCESS! Image generated (41804 chars)
+[21:54:48] ============================================================
+[21:54:48] IDM-VTON Function Called
+[21:54:48] API Key found: True
+[21:54:48] API Key prefix: r8_29lFLSsdTgPL...
+[21:54:48] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[21:54:48] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[21:54:48] Category: upper_body
+[21:54:48] Replicate client created
+[21:54:48] Opening files...
+[21:54:48] Files opened, calling Replicate API...
+[21:54:48] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[21:55:12] Output received: <class 'replicate.helpers.FileOutput'>
+[21:55:12] Output value: https://replicate.delivery/yhqm/c64TnrPdwx7sDlsdGP3TUksPEox7RdnoXU02fKTpMfTmDHxWA/output.jpg...
+[21:55:12] Output is bytes/object
+[21:55:13] Got 31628 bytes
+[21:55:13] SUCCESS! Image generated (42172 chars)
+[22:24:52] ============================================================
+[22:24:52] IDM-VTON Function Called
+[22:24:52] API Key found: True
+[22:24:52] API Key prefix: r8_29lFLSsdTgPL...
+[22:24:52] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[22:24:52] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[22:24:52] Category: upper_body
+[22:24:52] Replicate client created
+[22:24:52] Opening files...
+[22:24:52] Files opened, calling Replicate API...
+[22:24:52] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[22:25:25] Output received: <class 'replicate.helpers.FileOutput'>
+[22:25:25] Output value: https://replicate.delivery/yhqm/BUKwr2m14uZAGRVK8muJaOhC9DgcnRxwjhdGDtbIO19evjYLA/output.jpg...
+[22:25:25] Output is bytes/object
+[22:25:25] Got 31337 bytes
+[22:25:25] SUCCESS! Image generated (41784 chars)
+[23:14:21] ============================================================
+[23:14:21] IDM-VTON Function Called
+[23:14:21] API Key found: True
+[23:14:21] API Key prefix: r8_29lFLSsdTgPL...
+[23:14:21] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[23:14:21] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[23:14:21] Category: upper_body
+[23:14:21] Replicate client created
+[23:14:21] Opening files...
+[23:14:21] Files opened, calling Replicate API...
+[23:14:21] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[23:14:45] Output received: <class 'replicate.helpers.FileOutput'>
+[23:14:45] Output value: https://replicate.delivery/yhqm/hOALzOvpO3KDI9mCh3nnSQ8wp1fPMvYUm7057IhLyWTFHkYLA/output.jpg...
+[23:14:45] Output is bytes/object
+[23:14:46] Got 31642 bytes
+[23:14:46] SUCCESS! Image generated (42192 chars)
+[23:16:13] ============================================================
+[23:16:13] IDM-VTON Function Called
+[23:16:13] API Key found: True
+[23:16:13] API Key prefix: r8_29lFLSsdTgPL...
+[23:16:13] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[23:16:13] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[23:16:13] Category: upper_body
+[23:16:13] Replicate client created
+[23:16:13] Opening files...
+[23:16:13] Files opened, calling Replicate API...
+[23:16:13] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[23:16:38] Output received: <class 'replicate.helpers.FileOutput'>
+[23:16:38] Output value: https://replicate.delivery/yhqm/I3w7gjxl7VIPAZ7RetO3LynwQEx8X7nNw6Kyf6QXgj47PIxWA/output.jpg...
+[23:16:38] Output is bytes/object
+[23:16:38] Got 31339 bytes
+[23:16:38] SUCCESS! Image generated (41788 chars)
+[23:21:36] ============================================================
+[23:21:36] IDM-VTON Function Called
+[23:21:36] API Key found: True
+[23:21:36] API Key prefix: r8_29lFLSsdTgPL...
+[23:21:36] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[23:21:36] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[23:21:36] Category: upper_body
+[23:21:36] Replicate client created
+[23:21:36] Opening files...
+[23:21:36] Files opened, calling Replicate API...
+[23:21:36] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[23:21:58] Output received: <class 'replicate.helpers.FileOutput'>
+[23:21:58] Output value: https://replicate.delivery/yhqm/MzhlsPTf6mTDbqLkfJXvimgUxo3eCeywWXlkRlLLjvUyThEbB/output.jpg...
+[23:21:58] Output is bytes/object
+[23:21:59] Got 31318 bytes
+[23:21:59] SUCCESS! Image generated (41760 chars)
+[23:23:22] ============================================================
+[23:23:22] IDM-VTON Function Called
+[23:23:22] API Key found: True
+[23:23:22] API Key prefix: r8_29lFLSsdTgPL...
+[23:23:22] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[23:23:22] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[23:23:22] Category: upper_body
+[23:23:22] Replicate client created
+[23:23:22] Opening files...
+[23:23:22] Files opened, calling Replicate API...
+[23:23:22] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[23:23:47] Output received: <class 'replicate.helpers.FileOutput'>
+[23:23:47] Output value: https://replicate.delivery/yhqm/XuoNLe9PxWRnWyjsEn0eBPCE0GefWeYohgFZj8FsubyH1CJ2C/output.jpg...
+[23:23:47] Output is bytes/object
+[23:23:48] Got 34942 bytes
+[23:23:48] SUCCESS! Image generated (46592 chars)
+[00:08:12] ============================================================
+[00:08:12] IDM-VTON Function Called
+[00:08:12] API Key found: True
+[00:08:12] API Key prefix: r8_29lFLSsdTgPL...
+[00:08:12] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[00:08:12] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[00:08:12] Category: upper_body
+[00:08:12] Replicate client created
+[00:08:12] Opening files...
+[00:08:12] Files opened, calling Replicate API...
+[00:08:12] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[00:08:55] Output received: <class 'replicate.helpers.FileOutput'>
+[00:08:55] Output value: https://replicate.delivery/yhqm/WEF62EsqaeUhBa8I0v0elJRrDlRbLpwwV0OKPUil5cR9AJxWA/output.jpg...
+[00:08:55] Output is bytes/object
+[00:08:56] Got 33566 bytes
+[00:08:56] SUCCESS! Image generated (44756 chars)
+[00:10:04] ============================================================
+[00:10:04] IDM-VTON Function Called
+[00:10:04] API Key found: True
+[00:10:04] API Key prefix: r8_29lFLSsdTgPL...
+[00:10:04] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[00:10:04] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[00:10:04] Category: upper_body
+[00:10:04] Replicate client created
+[00:10:04] Opening files...
+[00:10:04] Files opened, calling Replicate API...
+[00:10:04] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[00:10:31] Output received: <class 'replicate.helpers.FileOutput'>
+[00:10:31] Output value: https://replicate.delivery/yhqm/eDfG5zzraCsTfpM7pSjqrlA0gSPjOzc6fCATYeL6tR8jTIJ2C/output.jpg...
+[00:10:31] Output is bytes/object
+[00:10:31] Got 33425 bytes
+[00:10:31] SUCCESS! Image generated (44568 chars)
+[00:11:19] ============================================================
+[00:11:19] IDM-VTON Function Called
+[00:11:19] API Key found: True
+[00:11:19] API Key prefix: r8_29lFLSsdTgPL...
+[00:11:19] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[00:11:19] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[00:11:19] Category: upper_body
+[00:11:19] Replicate client created
+[00:11:19] Opening files...
+[00:11:19] Files opened, calling Replicate API...
+[00:11:19] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[00:11:41] Output received: <class 'replicate.helpers.FileOutput'>
+[00:11:41] Output value: https://replicate.delivery/yhqm/51klfKMsd4zEVi5AFR3HS6FE3quiegIZ4VpthA6vRN0jDJxWA/output.jpg...
+[00:11:41] Output is bytes/object
+[00:11:42] Got 34934 bytes
+[00:11:42] SUCCESS! Image generated (46580 chars)
+[00:14:12] ============================================================
+[00:14:12] IDM-VTON Function Called
+[00:14:12] API Key found: True
+[00:14:12] API Key prefix: r8_29lFLSsdTgPL...
+[00:14:12] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[00:14:12] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[00:14:12] Category: upper_body
+[00:14:12] Replicate client created
+[00:14:12] Opening files...
+[00:14:12] Files opened, calling Replicate API...
+[00:14:12] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[00:14:36] Output received: <class 'replicate.helpers.FileOutput'>
+[00:14:36] Output value: https://replicate.delivery/yhqm/TJtOJbUsBHrtIFtkceZX8E7rGOkCgf39dTwcigSjyaQSGJxWA/output.jpg...
+[00:14:36] Output is bytes/object
+[00:14:36] Got 33456 bytes
+[00:14:36] SUCCESS! Image generated (44608 chars)
+[00:49:04] ============================================================
+[00:49:04] IDM-VTON Function Called
+[00:49:04] API Key found: True
+[00:49:04] API Key prefix: r8_29lFLSsdTgPL...
+[00:49:04] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[00:49:04] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[00:49:04] Category: lower_body
+[00:49:04] Replicate client created
+[00:49:04] Opening files...
+[00:49:04] Files opened, calling Replicate API...
+[00:49:04] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[00:49:27] Output received: <class 'replicate.helpers.FileOutput'>
+[00:49:27] Output value: https://replicate.delivery/yhqm/9Sf2Xeo1Ttvo6U836R1bjzYh4NJZarP5LfMboeUTbAt2bmEbB/output.jpg...
+[00:49:27] Output is bytes/object
+[00:49:28] Got 33088 bytes
+[00:49:28] SUCCESS! Image generated (44120 chars)
+[00:53:56] ============================================================
+[00:53:56] IDM-VTON Function Called
+[00:53:56] API Key found: True
+[00:53:56] API Key prefix: r8_29lFLSsdTgPL...
+[00:53:56] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[00:53:56] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[00:53:56] Category: lower_body
+[00:53:56] Replicate client created
+[00:53:56] Opening files...
+[00:53:56] Files opened, calling Replicate API...
+[00:53:56] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[00:54:20] Output received: <class 'replicate.helpers.FileOutput'>
+[00:54:20] Output value: https://replicate.delivery/yhqm/leSIuXJd0x36SKujKzof6L1c6joKettYH2CbfbsVJkeJcNJ2C/output.jpg...
+[00:54:20] Output is bytes/object
+[00:54:20] Got 33113 bytes
+[00:54:20] SUCCESS! Image generated (44152 chars)
+[00:57:05] ============================================================
+[00:57:05] IDM-VTON Function Called
+[00:57:05] API Key found: True
+[00:57:05] API Key prefix: r8_29lFLSsdTgPL...
+[00:57:05] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[00:57:05] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[00:57:05] Category: lower_body
+[00:57:05] Replicate client created
+[00:57:05] Opening files...
+[00:57:05] Files opened, calling Replicate API...
+[00:57:05] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[00:57:29] Output received: <class 'replicate.helpers.FileOutput'>
+[00:57:29] Output value: https://replicate.delivery/yhqm/T1sKejo7b42PSS19vL1VGfsT7fN8iBbVLCcJD5p3G31f5mEbB/output.jpg...
+[00:57:29] Output is bytes/object
+[00:57:30] Got 33102 bytes
+[00:57:30] SUCCESS! Image generated (44136 chars)
+[01:00:02] ============================================================
+[01:00:02] IDM-VTON Function Called
+[01:00:02] API Key found: True
+[01:00:02] API Key prefix: r8_29lFLSsdTgPL...
+[01:00:02] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[01:00:02] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[01:00:02] Category: lower_body
+[01:00:02] Replicate client created
+[01:00:02] Opening files...
+[01:00:02] Files opened, calling Replicate API...
+[01:00:02] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[01:00:28] Output received: <class 'replicate.helpers.FileOutput'>
+[01:00:28] Output value: https://replicate.delivery/yhqm/nO02eeTjCwiyB0KJ5LwlE817kyyHbpTsEgsdW2JES1pSxJxWA/output.jpg...
+[01:00:28] Output is bytes/object
+[01:00:29] Got 33090 bytes
+[01:00:29] SUCCESS! Image generated (44120 chars)
+[01:16:23] ============================================================
+[01:16:23] IDM-VTON Function Called
+[01:16:23] API Key found: True
+[01:16:23] API Key prefix: r8_29lFLSsdTgPL...
+[01:16:23] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[01:16:23] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[01:16:23] Category: lower_body
+[01:16:23] Replicate client created
+[01:16:23] Opening files...
+[01:16:23] Files opened, calling Replicate API...
+[01:16:23] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[01:16:23] Garment description: lower body clothing (pants, jeans, skirt)
+[01:16:48] Output received: <class 'replicate.helpers.FileOutput'>
+[01:16:48] Output value: https://replicate.delivery/yhqm/iJG1mXSzFUYjHNXoUUf9356Uu4RMj0CLAkArk7bLQYXTAlYLA/output.jpg...
+[01:16:48] Output is bytes/object
+[01:16:49] Got 33106 bytes
+[01:16:49] SUCCESS! Image generated (44144 chars)
+[01:17:54] ============================================================
+[01:17:54] IDM-VTON Function Called
+[01:17:54] API Key found: True
+[01:17:54] API Key prefix: r8_29lFLSsdTgPL...
+[01:17:54] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[01:17:54] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[01:17:54] Category: lower_body
+[01:17:54] Replicate client created
+[01:17:54] Opening files...
+[01:17:54] Files opened, calling Replicate API...
+[01:17:54] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[01:17:54] Garment description: lower body clothing (pants, jeans, skirt)
+[01:18:20] Output received: <class 'replicate.helpers.FileOutput'>
+[01:18:20] Output value: https://replicate.delivery/yhqm/HncBih6y2t5zHRwZuFyAJVDHJ544MVhq9semAc9J2cQBBlYLA/output.jpg...
+[01:18:20] Output is bytes/object
+[01:18:20] Got 33095 bytes
+[01:18:20] SUCCESS! Image generated (44128 chars)
+[01:24:26] ============================================================
+[01:24:26] IDM-VTON Function Called
+[01:24:26] API Key found: True
+[01:24:26] API Key prefix: r8_29lFLSsdTgPL...
+[01:24:26] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[01:24:26] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[01:24:26] Category: lower_body
+[01:24:26] Replicate client created
+[01:24:26] Opening files...
+[01:24:26] Files opened, calling Replicate API...
+[01:24:26] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[01:24:26] Garment description: lower body clothing (pants, jeans, skirt)
+[01:24:48] Output received: <class 'replicate.helpers.FileOutput'>
+[01:24:48] Output value: https://replicate.delivery/yhqm/MYsoPyuRcPY7OBfLD9ZwskkwOhMT9ehA8QLnYqvjAkHFIKxWA/output.jpg...
+[01:24:48] Output is bytes/object
+[01:24:49] Got 31966 bytes
+[01:24:49] SUCCESS! Image generated (42624 chars)
+[09:39:30] ============================================================
+[09:39:30] Sequential Multi-Garment Try-On Called
+[09:39:30] Number of garments: 3
+[09:39:30] Replicate client created
+[09:39:30] Input categories: ['Jacket', 'Pant', 'Shoes']
+[09:39:30] Scenario: Default Z-order
+[09:39:30] Processing order: ['Pant', 'Jacket', 'Shoes']
+[09:39:30] 
+Step 1: Processing Pant (lower_body)
+[09:39:30]   Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg
+[09:39:30]   Description: lower body clothing (pants, jeans, skirt)
+[09:39:53]   Output received: <class 'replicate.helpers.FileOutput'>
+[09:39:53]   Saved bytes to temp file
+[09:39:53]   Step 1 complete, intermediate image: C:\Users\AKHILR~1\AppData\Local\Temp\tmp306pxl9t.jpg
+[09:39:53] 
+Step 2: Processing Jacket (upper_body)
+[09:39:53]   Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg
+[09:39:53]   Description: upper body clothing (shirt, jacket, hoodie)
+[09:40:15]   Output received: <class 'replicate.helpers.FileOutput'>
+[09:40:15]   Saved bytes to temp file
+[09:40:15]   Step 2 complete, intermediate image: C:\Users\AKHILR~1\AppData\Local\Temp\tmpx3xltp_0.jpg
+[09:40:15] 
+Step 3: Processing Shoes (feet)
+[09:40:15]   Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\2d140e1d5033433687b01f190ff5b2d7.jpg
+[09:40:15]   Description: footwear (shoes, sneakers)
+[09:40:35]   Output received: <class 'replicate.helpers.FileOutput'>
+[09:40:36]   Saved bytes to temp file
+[09:40:36]   Step 3 complete, intermediate image: C:\Users\AKHILR~1\AppData\Local\Temp\tmpktnq0ki7.jpg
+[09:40:36] 
+All steps complete, reading final image...
+[09:40:36] Cleaning up temp files...
+[09:40:36] SUCCESS! Sequential multi-garment try-on complete
+[09:40:51] ============================================================
+[09:40:51] IDM-VTON Function Called
+[09:40:51] API Key found: True
+[09:40:51] API Key prefix: r8_29lFLSsdTgPL...
+[09:40:51] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[09:40:51] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\2d140e1d5033433687b01f190ff5b2d7.jpg (exists: True)
+[09:40:51] Category: feet
+[09:40:51] Replicate client created
+[09:40:51] Opening files...
+[09:40:51] Files opened, calling Replicate API...
+[09:40:51] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[09:40:51] Garment description: footwear (shoes, sneakers)
+[09:41:14] Output received: <class 'replicate.helpers.FileOutput'>
+[09:41:14] Output value: https://replicate.delivery/yhqm/EorhMhQCcnqyCNNv9jBvMQY0FhIWhPyzFINEsPrUaKMYWUsF/output.jpg...
+[09:41:14] Output is bytes/object
+[09:41:15] Got 33727 bytes
+[09:41:15] SUCCESS! Image generated (44972 chars)
+[10:23:25] ============================================================
+[10:23:25] Sequential Multi-Garment Try-On Called
+[10:23:25] Number of garments: 2
+[10:23:25] Replicate client created
+[10:23:25] Input categories: ['Pant', 'Shoes']
+[10:23:25] Scenario: Default Z-order
+[10:23:25] Processing order: ['Pant', 'Shoes']
+[10:23:25] 
+Step 1: Processing Pant (lower_body)
+[10:23:25]   Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg
+[10:23:25]   Description: lower body clothing (pants, jeans, skirt)
+[10:23:49]   Output received: <class 'replicate.helpers.FileOutput'>
+[10:23:49]   Saved bytes to temp file
+[10:23:49]   Step 1 complete, intermediate image: C:\Users\AKHILR~1\AppData\Local\Temp\tmpmw6pposf.jpg
+[10:23:49] 
+Step 2: Processing Shoes (feet)
+[10:23:49]   Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\2d140e1d5033433687b01f190ff5b2d7.jpg
+[10:23:49]   Description: footwear (shoes, sneakers)
+[10:24:11]   Output received: <class 'replicate.helpers.FileOutput'>
+[10:24:11]   Saved bytes to temp file
+[10:24:11]   Step 2 complete, intermediate image: C:\Users\AKHILR~1\AppData\Local\Temp\tmpo4_olieq.jpg
+[10:24:11] 
+All steps complete, reading final image...
+[10:24:11] Cleaning up temp files...
+[10:24:11] SUCCESS! Sequential multi-garment try-on complete
+[10:29:10] ============================================================
+[10:29:10] Sequential Multi-Garment Try-On Called
+[10:29:10] Number of garments: 2
+[10:29:10] Replicate client created
+[10:29:10] Input categories: ['Pant', 'Shoes']
+[10:29:10] Scenario: Default Z-order
+[10:29:10] Processing order: ['Pant', 'Shoes']
+[10:29:10] 
+Step 1: Processing Pant (lower_body)
+[10:29:10]   Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg
+[10:29:10]   Description: lower body clothing (pants, jeans, skirt)
+[10:29:48]   Output received: <class 'replicate.helpers.FileOutput'>
+[10:29:48]   Saved bytes to temp file
+[10:29:48]   Step 1 complete, intermediate image: C:\Users\AKHILR~1\AppData\Local\Temp\tmp3jqir2os.jpg
+[10:29:48] 
+Step 2: Processing Shoes (feet)
+[10:29:48]   Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\2d140e1d5033433687b01f190ff5b2d7.jpg
+[10:29:48]   Description: footwear (shoes, sneakers)
+[10:30:10]   Output received: <class 'replicate.helpers.FileOutput'>
+[10:30:11]   Saved bytes to temp file
+[10:30:11]   Step 2 complete, intermediate image: C:\Users\AKHILR~1\AppData\Local\Temp\tmpvbqdm7uy.jpg
+[10:30:11] 
+All steps complete, reading final image...
+[10:30:11] Final image size: 33945 bytes
+[10:30:11] Debug copy saved to: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\debug_sequential_output.jpg
+[10:30:11] Cleaning up temp files...
+[10:30:11] SUCCESS! Sequential multi-garment try-on complete
+[10:59:58] ============================================================
+[10:59:58] IDM-VTON Function Called
+[10:59:58] API Key found: True
+[10:59:58] API Key prefix: r8_29lFLSsdTgPL...
+[10:59:58] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[10:59:58] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[10:59:58] Category: lower_body
+[10:59:58] Replicate client created
+[10:59:58] Opening files...
+[10:59:58] Files opened, calling Replicate API...
+[10:59:58] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[10:59:58] Garment description: lower body clothing (pants, jeans, skirt)
+[11:00:36] Output received: <class 'replicate.helpers.FileOutput'>
+[11:00:36] Output value: https://replicate.delivery/yhqm/PWnfBZLInERhKCG6POttkLJJWHfwXmADvqWI7An16m46jSxWA/output.jpg...
+[11:00:36] Output is bytes/object
+[11:00:37] Got 31976 bytes
+[11:00:37] SUCCESS! Image generated (42636 chars)
+[12:00:08] ============================================================
+[12:00:08] IDM-VTON Function Called
+[12:00:08] API Key found: True
+[12:00:08] API Key prefix: r8_29lFLSsdTgPL...
+[12:00:08] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[12:00:08] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[12:00:08] Category: upper_body
+[12:00:08] Replicate client created
+[12:00:08] Opening files...
+[12:00:08] Files opened, calling Replicate API...
+[12:00:08] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[12:00:08] Garment description: upper body clothing (shirt, jacket, hoodie)
+[12:00:31] Output received: <class 'replicate.helpers.FileOutput'>
+[12:00:31] Output value: https://replicate.delivery/yhqm/AZdt4PT56n5tCRozu3sqFz6RQfxO3bIulw03QEWOJ4sCupYLA/output.jpg...
+[12:00:31] Output is bytes/object
+[12:00:31] Got 32105 bytes
+[12:00:31] SUCCESS! Image generated (42808 chars)
+[12:01:10] ============================================================
+[12:01:10] IDM-VTON Function Called
+[12:01:10] API Key found: True
+[12:01:10] API Key prefix: r8_29lFLSsdTgPL...
+[12:01:10] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[12:01:10] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[12:01:10] Category: lower_body
+[12:01:10] Replicate client created
+[12:01:10] Opening files...
+[12:01:10] Files opened, calling Replicate API...
+[12:01:10] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[12:01:10] Garment description: lower body clothing (pants, jeans, skirt)
+[12:01:33] Output received: <class 'replicate.helpers.FileOutput'>
+[12:01:33] Output value: https://replicate.delivery/yhqm/nPvlPhlLzzJdIllOGPHn41Z9e6xrftfhhaWnwLUzwcSH6mitA/output.jpg...
+[12:01:33] Output is bytes/object
+[12:01:33] Got 31987 bytes
+[12:01:33] SUCCESS! Image generated (42652 chars)
+[12:19:24] ============================================================
+[12:19:24] IDM-VTON Function Called
+[12:19:24] API Key found: True
+[12:19:24] API Key prefix: r8_29lFLSsdTgPL...
+[12:19:24] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[12:19:24] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[12:19:24] Category: upper_body
+[12:19:24] Replicate client created
+[12:19:24] Opening files...
+[12:19:24] Files opened, calling Replicate API...
+[12:19:24] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[12:19:24] Garment description: upper body clothing (shirt, jacket, hoodie)
+[12:19:46] Output received: <class 'replicate.helpers.FileOutput'>
+[12:19:46] Output value: https://replicate.delivery/yhqm/bh6RRknTZpL6BpmQYuOGe2IFPeiDEC1G5yDFu4mIgiEIuTxWA/output.jpg...
+[12:19:46] Output is bytes/object
+[12:19:47] Got 31708 bytes
+[12:19:47] SUCCESS! Image generated (42280 chars)
+[13:52:43] ============================================================
+[13:52:43] IDM-VTON Function Called
+[13:52:43] API Key found: True
+[13:52:43] API Key prefix: r8_29lFLSsdTgPL...
+[13:52:43] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[13:52:43] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\1ce5ba7fb4164280bc222db268b10e7c.jpg (exists: True)
+[13:52:43] Category: upper_body
+[13:52:43] Replicate client created
+[13:52:43] Opening files...
+[13:52:43] Files opened, calling Replicate API...
+[13:52:43] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[13:52:43] Garment description: upper body clothing (shirt, jacket, hoodie)
+[13:53:07] Output received: <class 'replicate.helpers.FileOutput'>
+[13:53:07] Output value: https://replicate.delivery/yhqm/QmmmCdhmEN5ULFp8t4gyGggQxOFOWkZptcgaMndgcmmaRVsF/output.jpg...
+[13:53:07] Output is bytes/object
+[13:53:07] Got 37432 bytes
+[13:53:07] SUCCESS! Image generated (49912 chars)
+[13:53:41] ============================================================
+[13:53:41] IDM-VTON Function Called
+[13:53:41] API Key found: True
+[13:53:41] API Key prefix: r8_29lFLSsdTgPL...
+[13:53:41] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[13:53:41] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\1ce5ba7fb4164280bc222db268b10e7c.jpg (exists: True)
+[13:53:41] Category: upper_body
+[13:53:41] Replicate client created
+[13:53:41] Opening files...
+[13:53:41] Files opened, calling Replicate API...
+[13:53:41] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[13:53:41] Garment description: upper body clothing (shirt, jacket, hoodie)
+[13:54:05] Output received: <class 'replicate.helpers.FileOutput'>
+[13:54:05] Output value: https://replicate.delivery/yhqm/1a1YJnk2F5bDAJWgJQp9CdrjqNcRZA5JJmr20HH2ZJZpRVsF/output.jpg...
+[13:54:05] Output is bytes/object
+[13:54:06] Got 42315 bytes
+[13:54:06] SUCCESS! Image generated (56420 chars)
+[15:30:05] ============================================================
+[15:30:05] IDM-VTON Function Called
+[15:30:05] API Key found: True
+[15:30:05] API Key prefix: r8_29lFLSsdTgPL...
+[15:30:05] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[15:30:05] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[15:30:05] Category: upper_body
+[15:30:05] Replicate client created
+[15:30:05] Opening files...
+[15:30:05] Files opened, calling Replicate API...
+[15:30:05] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[15:30:05] Garment description: upper body clothing (shirt, jacket, hoodie)
+[15:30:29] Output received: <class 'replicate.helpers.FileOutput'>
+[15:30:29] Output value: https://replicate.delivery/yhqm/U0u27eOOH41lHajWA9KQAlpnrSafXb5hQaNjHkAxEAq8gWxWA/output.jpg...
+[15:30:29] Output is bytes/object
+[15:30:29] Got 32103 bytes
+[15:30:29] SUCCESS! Image generated (42804 chars)
+[15:52:08] ============================================================
+[15:52:08] IDM-VTON Function Called
+[15:52:08] API Key found: True
+[15:52:08] API Key prefix: r8_29lFLSsdTgPL...
+[15:52:08] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[15:52:08] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[15:52:08] Category: upper_body
+[15:52:08] Replicate client created
+[15:52:08] Opening files...
+[15:52:08] Files opened, calling Replicate API...
+[15:52:08] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[15:52:08] Garment description: upper body clothing (shirt, jacket, hoodie)
+[15:52:48] Output received: <class 'replicate.helpers.FileOutput'>
+[15:52:48] Output value: https://replicate.delivery/yhqm/hE8e1UTgJaQUXiJyrAmepZaQ7VhkmY3nmC7xonxYy6G41WxWA/output.jpg...
+[15:52:48] Output is bytes/object
+[15:52:49] Got 32118 bytes
+[15:52:49] SUCCESS! Image generated (42824 chars)
+[15:55:28] ============================================================
+[15:55:28] IDM-VTON Function Called
+[15:55:28] API Key found: True
+[15:55:28] API Key prefix: r8_29lFLSsdTgPL...
+[15:55:28] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[15:55:28] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[15:55:28] Category: upper_body
+[15:55:28] Replicate client created
+[15:55:28] Opening files...
+[15:55:28] Files opened, calling Replicate API...
+[15:55:28] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[15:55:28] Garment description: upper body clothing (shirt, jacket, hoodie)
+[15:55:50] Output received: <class 'replicate.helpers.FileOutput'>
+[15:55:50] Output value: https://replicate.delivery/yhqm/hehwBHEuPXSKSyNpVwQNxZ9Hs4xXEj73UZ4f5ghsRee5ibFbB/output.jpg...
+[15:55:50] Output is bytes/object
+[15:55:50] Got 34623 bytes
+[15:55:50] SUCCESS! Image generated (46164 chars)
+[16:20:29] ============================================================
+[16:20:29] IDM-VTON Function Called
+[16:20:29] API Key found: True
+[16:20:29] API Key prefix: r8_29lFLSsdTgPL...
+[16:20:29] Mannequin: C:\Users\AKHILR~1\AppData\Local\Temp\tmpmkqkgkdh.png (exists: True)
+[16:20:29] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[16:20:29] Category: upper_body
+[16:20:29] Replicate client created
+[16:20:29] Opening files...
+[16:20:29] Resized mannequin to 768x1024: C:\Users\AKHILR~1\AppData\Local\Temp\tmp_yuvrtxa_resized.png
+[16:20:30] Resized cloth to 768x1024: C:\Users\AKHILR~1\AppData\Local\Temp\tmpxsfk46iv_resized.png
+[16:20:30] Files opened, calling Replicate API...
+[16:20:30] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[16:20:30] Garment description: upper body clothing (shirt, jacket, hoodie)
+[16:20:52] Output received: <class 'replicate.helpers.FileOutput'>
+[16:20:52] Output value: https://replicate.delivery/yhqm/oSceC1tRw9wAACvMCGvbMuwmd4ukfnYV9gxPZRYLUXGMQXxWA/output.jpg...
+[16:20:52] Output is bytes/object
+[16:20:53] Got 31623 bytes
+[16:20:53] SUCCESS! Image generated (42164 chars)
+[16:23:37] ============================================================
+[16:23:37] IDM-VTON Function Called
+[16:23:37] API Key found: True
+[16:23:37] API Key prefix: r8_29lFLSsdTgPL...
+[16:23:37] Mannequin: C:\Users\AKHILR~1\AppData\Local\Temp\tmpqc_gdq8j.png (exists: True)
+[16:23:37] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[16:23:37] Category: upper_body
+[16:23:37] Replicate client created
+[16:23:37] Opening files...
+[16:23:37] Resized mannequin to 768x1024: C:\Users\AKHILR~1\AppData\Local\Temp\tmp31_a80cl_resized.png
+[16:23:37] Resized cloth to 768x1024: C:\Users\AKHILR~1\AppData\Local\Temp\tmpjz9jb6x__resized.png
+[16:23:37] Files opened, calling Replicate API...
+[16:23:37] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[16:23:37] Garment description: upper body clothing (shirt, jacket, hoodie)
+[16:24:07] Output received: <class 'replicate.helpers.FileOutput'>
+[16:24:07] Output value: https://replicate.delivery/yhqm/9efVgZaktwqSl0g3azfzkEUyEPJGW80AT0rqcb2FsvgeMdFbB/output.jpg...
+[16:24:07] Output is bytes/object
+[16:24:08] Got 31625 bytes
+[16:24:08] SUCCESS! Image generated (42168 chars)
+[16:25:19] ============================================================
+[16:25:19] IDM-VTON Function Called
+[16:25:19] API Key found: True
+[16:25:19] API Key prefix: r8_29lFLSsdTgPL...
+[16:25:19] Mannequin: C:\Users\AKHILR~1\AppData\Local\Temp\tmpnhaihto8.png (exists: True)
+[16:25:19] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[16:25:19] Category: upper_body
+[16:25:19] Replicate client created
+[16:25:19] Opening files...
+[16:25:19] Resized mannequin to 768x1024: C:\Users\AKHILR~1\AppData\Local\Temp\tmp3xra_w6m_resized.png
+[16:25:19] Resized cloth to 768x1024: C:\Users\AKHILR~1\AppData\Local\Temp\tmpn2q6rzy7_resized.png
+[16:25:19] Files opened, calling Replicate API...
+[16:25:19] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[16:25:19] Garment description: upper body clothing (shirt, jacket, hoodie)
+[16:25:44] Output received: <class 'replicate.helpers.FileOutput'>
+[16:25:44] Output value: https://replicate.delivery/yhqm/QjhaYXwl6GoUGNgHtrF17NgeHftRm1uws18GWDpf7ZohpuitA/output.jpg...
+[16:25:44] Output is bytes/object
+[16:25:45] Got 31653 bytes
+[16:25:45] SUCCESS! Image generated (42204 chars)
+[16:29:19] ============================================================
+[16:29:19] IDM-VTON Function Called
+[16:29:19] API Key found: True
+[16:29:19] API Key prefix: r8_29lFLSsdTgPL...
+[16:29:19] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[16:29:19] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[16:29:19] Category: upper_body
+[16:29:19] Replicate client created
+[16:29:19] Opening files...
+[16:29:20] Resized mannequin to 768x1024: C:\Users\AKHILR~1\AppData\Local\Temp\tmpkpfgx280_resized.png
+[16:29:20] Resized cloth to 768x1024: C:\Users\AKHILR~1\AppData\Local\Temp\tmpy0hnfyp2_resized.png
+[16:29:20] Files opened, calling Replicate API...
+[16:29:20] Model: cuuupid/idm-vton:0513734a452173b8173e907e3a59d19a36266e55b48528559432bd21c7d7e985
+[16:29:20] Garment description: upper body clothing (shirt, jacket, hoodie)
+[16:29:45] Output received: <class 'replicate.helpers.FileOutput'>
+[16:29:45] Output value: https://replicate.delivery/yhqm/Z0QYrD2BTlZlExKpF7USJUIAoJqrk7VAy0RSWKBziaLI2VsF/output.jpg...
+[16:29:45] Output is bytes/object
+[16:29:45] Got 32350 bytes
+[16:29:45] SUCCESS! Image generated (43136 chars)

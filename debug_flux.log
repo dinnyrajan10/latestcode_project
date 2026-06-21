@@ -1,0 +1,11 @@
+[10:46:56] ============================================================
+[10:46:56] FLUX Kontext Pro Function Called
+[10:46:56] API Key found: True
+[10:46:56] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[10:46:56] Prompt: Female mannequin wearing Denim Pant, Sports Shoes, ecommerce studio photography, full body, fashion catalog, professional lighting, white background, high quality, detailed
+[10:46:56] Replicate client created
+[10:46:56] Mannequin file opened, calling FLUX Kontext Pro API...
+[10:47:07] Output received: <class 'replicate.helpers.FileOutput'>
+[10:47:07] Output is bytes/object
+[10:47:08] Got 171470 bytes
+[10:47:08] SUCCESS! Image generated (228628 chars)

@@ -1,0 +1,109 @@
+[12:52:09] ============================================================
+[12:52:09] oot_diffusion Function Called
+[12:52:09] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[12:52:09] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\a5492686be4847db84599bdad0560b82.jpg (exists: True)
+[12:52:09] Category: lower_body
+[12:52:09] Replicate client created
+[12:52:09] Opening files...
+[12:52:09] Calling oot_diffusion API...
+[12:52:09] Model: viktorfa/oot_diffusion:9f8fa4956970dde99689af7488157a30aa152e23953526a605df1d77598343d7
+[12:53:13] ERROR: The read operation timed out
+[12:53:13] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 136, in handle_request
+    raise exc
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+        self.READ_NUM_BYTES, timeout=timeout
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_backends\sync.py", line 126, in read
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 870, in oot_diffusion_tryon
+    output = client.run(
+        "viktorfa/oot_diffusion:9f8fa4956970dde99689af7488157a30aa152e23953526a605df1d77598343d7",
+        input=input_data,
+        timeout=300  # 5 minutes timeout
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 46, in run
+    prediction = client.predictions.create(
+        version=version_id, input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\prediction.py", line 497, in create
+    resp = self._client._request("POST", "/v1/predictions", json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 88, in _request
+    resp = self._client.request(method, path, **kwargs)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 293, in handle_request
+    response = self._wrapped_transport.handle_request(request)  # type: ignore
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout: The read operation timed out
+
+[12:53:13] ============================================================
+[12:53:13] oot_diffusion Function Called
+[12:53:13] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[12:53:13] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\a5492686be4847db84599bdad0560b82.jpg (exists: True)
+[12:53:13] Category: lower_body
+[12:53:13] Replicate client created
+[12:53:13] Opening files...
+[12:53:13] Calling oot_diffusion API...
+[12:53:13] Model: viktorfa/oot_diffusion:9f8fa4956970dde99689af7488157a30aa152e23953526a605df1d77598343d7
+[12:53:46] Output received: <class 'list'>
+[12:53:46] Output URL: https://replicate.delivery/xezq/TiHoJ4Onfx06X6jxGinwFRqUzkFNuXTBMgvSV1l8WjLAHqYLA/tmpnq7sf467.png
+[12:53:47] Downloaded 812861 bytes
+[12:53:47] SUCCESS! Image generated (1083816 chars)

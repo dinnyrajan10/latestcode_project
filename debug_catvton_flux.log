@@ -1,0 +1,1363 @@
+[11:35:47] ============================================================
+[11:35:47] catvton-flux Function Called
+[11:35:47] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[11:35:47] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[11:35:47] Category: upper_body
+[11:35:47] Replicate client created
+[11:35:47] Generating segmentation mask...
+[11:35:47] WARNING: Could not generate mask, proceeding without it
+[11:35:47] Opening files...
+[11:35:47] Calling catvton-flux API...
+[11:35:47] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[11:36:52] ERROR: The read operation timed out
+[11:36:52] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 136, in handle_request
+    raise exc
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+        self.READ_NUM_BYTES, timeout=timeout
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_backends\sync.py", line 126, in read
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 963, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 46, in run
+    prediction = client.predictions.create(
+        version=version_id, input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\prediction.py", line 497, in create
+    resp = self._client._request("POST", "/v1/predictions", json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 88, in _request
+    resp = self._client.request(method, path, **kwargs)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 293, in handle_request
+    response = self._wrapped_transport.handle_request(request)  # type: ignore
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout: The read operation timed out
+
+[11:36:52] ============================================================
+[11:36:52] catvton-flux Function Called
+[11:36:52] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[11:36:52] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[11:36:52] Category: upper_body
+[11:36:52] Replicate client created
+[11:36:52] Generating segmentation mask...
+[11:36:52] WARNING: Could not generate mask, proceeding without it
+[11:36:52] Opening files...
+[11:36:52] Calling catvton-flux API...
+[11:36:52] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[11:37:56] ERROR: The read operation timed out
+[11:37:56] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 136, in handle_request
+    raise exc
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+        self.READ_NUM_BYTES, timeout=timeout
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_backends\sync.py", line 126, in read
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 963, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 46, in run
+    prediction = client.predictions.create(
+        version=version_id, input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\prediction.py", line 497, in create
+    resp = self._client._request("POST", "/v1/predictions", json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 88, in _request
+    resp = self._client.request(method, path, **kwargs)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 293, in handle_request
+    response = self._wrapped_transport.handle_request(request)  # type: ignore
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout: The read operation timed out
+
+[11:49:38] ============================================================
+[11:49:38] catvton-flux Function Called
+[11:49:38] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[11:49:38] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[11:49:38] Category: upper_body
+[11:49:39] Replicate client created with 5-minute timeout
+[11:49:39] Generating segmentation mask...
+[11:49:39] WARNING: Could not generate mask, proceeding without it
+[11:49:39] Opening files...
+[11:49:39] Calling catvton-flux API...
+[11:49:39] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[11:49:39] ERROR: Client.__init__() got an unexpected keyword argument 'http_client'
+[11:49:39] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 966, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 46, in run
+    prediction = client.predictions.create(
+        version=version_id, input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\prediction.py", line 485, in create
+    input = encode_json(
+        input,
+        client=self._client,
+        file_encoding_strategy=file_encoding_strategy,
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\helpers.py", line 36, in encode_json
+    key: encode_json(value, client, file_encoding_strategy)
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\helpers.py", line 47, in encode_json
+    return client.files.create(obj).urls["get"]
+           ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\file.py", line 83, in create
+    resp = self._client._request(
+        "POST", "/v1/files", timeout=None, **_create_file_params(file, **params)
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 88, in _request
+    resp = self._client.request(method, path, **kwargs)
+           ^^^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 66, in _client
+    self.__client = _build_httpx_client(
+                    ~~~~~~~~~~~~~~~~~~~^
+        httpx.Client,
+        ^^^^^^^^^^^^^
+    ...<3 lines>...
+        **self._client_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )  # type: ignore[assignment]
+    ^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 396, in _build_httpx_client
+    return client_type(
+        base_url=base_url,
+    ...<3 lines>...
+        **kwargs,
+    )
+TypeError: Client.__init__() got an unexpected keyword argument 'http_client'
+
+[11:49:39] ============================================================
+[11:49:39] catvton-flux Function Called
+[11:49:39] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[11:49:39] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\fa767c6bb4d14d5995fa79bed4e07915.jpg (exists: True)
+[11:49:39] Category: upper_body
+[11:49:40] Replicate client created with 5-minute timeout
+[11:49:40] Generating segmentation mask...
+[11:49:40] WARNING: Could not generate mask, proceeding without it
+[11:49:40] Opening files...
+[11:49:40] Calling catvton-flux API...
+[11:49:40] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[11:49:40] ERROR: Client.__init__() got an unexpected keyword argument 'http_client'
+[11:49:40] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 966, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 46, in run
+    prediction = client.predictions.create(
+        version=version_id, input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\prediction.py", line 485, in create
+    input = encode_json(
+        input,
+        client=self._client,
+        file_encoding_strategy=file_encoding_strategy,
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\helpers.py", line 36, in encode_json
+    key: encode_json(value, client, file_encoding_strategy)
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\helpers.py", line 47, in encode_json
+    return client.files.create(obj).urls["get"]
+           ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\file.py", line 83, in create
+    resp = self._client._request(
+        "POST", "/v1/files", timeout=None, **_create_file_params(file, **params)
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 88, in _request
+    resp = self._client.request(method, path, **kwargs)
+           ^^^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 66, in _client
+    self.__client = _build_httpx_client(
+                    ~~~~~~~~~~~~~~~~~~~^
+        httpx.Client,
+        ^^^^^^^^^^^^^
+    ...<3 lines>...
+        **self._client_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )  # type: ignore[assignment]
+    ^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 396, in _build_httpx_client
+    return client_type(
+        base_url=base_url,
+    ...<3 lines>...
+        **kwargs,
+    )
+TypeError: Client.__init__() got an unexpected keyword argument 'http_client'
+
+[11:52:23] ============================================================
+[11:52:23] catvton-flux Function Called
+[11:52:23] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[11:52:23] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[11:52:23] Category: upper_body
+[11:52:23] Replicate client created
+[11:52:23] Generating segmentation mask...
+[11:52:23] WARNING: Could not generate mask, proceeding without it
+[11:52:23] Opening files...
+[11:52:23] Calling catvton-flux API...
+[11:52:23] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[11:53:25] ERROR: 403 Client Error. (Request ID: Root=1-6a37835b-64a0a3fb4825520059900bcc;ee7daa0b-cbf1-480e-bd07-43d393afd381)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+[11:53:25] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 963, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 81, in run
+    raise ModelError(prediction)
+replicate.exceptions.ModelError: 403 Client Error. (Request ID: Root=1-6a37835b-64a0a3fb4825520059900bcc;ee7daa0b-cbf1-480e-bd07-43d393afd381)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+
+[11:53:25] ============================================================
+[11:53:25] catvton-flux Function Called
+[11:53:25] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[11:53:25] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\129120053fbb4ab0bd1000ba7a8c3873.jpg (exists: True)
+[11:53:25] Category: upper_body
+[11:53:25] Replicate client created
+[11:53:25] Generating segmentation mask...
+[11:53:25] WARNING: Could not generate mask, proceeding without it
+[11:53:25] Opening files...
+[11:53:25] Calling catvton-flux API...
+[11:53:25] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[11:53:30] ERROR: 403 Client Error. (Request ID: Root=1-6a378360-2c72b51c21ad68684c45bcd3;63a0635d-5683-46e9-a759-70e89638c81e)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+[11:53:30] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 963, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 81, in run
+    raise ModelError(prediction)
+replicate.exceptions.ModelError: 403 Client Error. (Request ID: Root=1-6a378360-2c72b51c21ad68684c45bcd3;63a0635d-5683-46e9-a759-70e89638c81e)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+
+[12:20:16] ============================================================
+[12:20:16] catvton-flux Function Called
+[12:20:16] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[12:20:16] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[12:20:16] Category: lower_body
+[12:20:16] Replicate client created
+[12:20:16] Opening files...
+[12:20:16] Calling catvton-flux API...
+[12:20:16] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[12:21:49] ERROR: 403 Client Error. (Request ID: Root=1-6a378a02-5866a98c4ede05ed12a8fc58;d1e3fd52-2792-4561-9619-9636371f0f67)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+[12:21:49] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 879, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 81, in run
+    raise ModelError(prediction)
+replicate.exceptions.ModelError: 403 Client Error. (Request ID: Root=1-6a378a02-5866a98c4ede05ed12a8fc58;d1e3fd52-2792-4561-9619-9636371f0f67)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+
+[12:21:49] ============================================================
+[12:21:49] catvton-flux Function Called
+[12:21:49] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[12:21:49] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[12:21:49] Category: lower_body
+[12:21:49] Replicate client created
+[12:21:49] Opening files...
+[12:21:49] Calling catvton-flux API...
+[12:21:49] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[12:21:54] ERROR: 403 Client Error. (Request ID: Root=1-6a378a08-706c34792892768f6853497a;8fb9c153-f802-4cb7-ae5b-020c20b8a479)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+[12:21:54] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 879, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 81, in run
+    raise ModelError(prediction)
+replicate.exceptions.ModelError: 403 Client Error. (Request ID: Root=1-6a378a08-706c34792892768f6853497a;8fb9c153-f802-4cb7-ae5b-020c20b8a479)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+
+[12:26:17] ============================================================
+[12:26:17] catvton-flux Function Called
+[12:26:17] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[12:26:17] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[12:26:17] Category: lower_body
+[12:26:17] Replicate client created
+[12:26:17] Opening files...
+[12:26:17] Calling catvton-flux API...
+[12:26:17] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[12:26:20] ERROR: ReplicateError Details:
+title: Input validation failed
+status: 422
+detail: - input: hf_token is required
+
+[12:26:20] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 873, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 46, in run
+    prediction = client.predictions.create(
+        version=version_id, input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\prediction.py", line 497, in create
+    resp = self._client._request("POST", "/v1/predictions", json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+title: Input validation failed
+status: 422
+detail: - input: hf_token is required
+
+
+[12:26:20] ============================================================
+[12:26:20] catvton-flux Function Called
+[12:26:20] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[12:26:20] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[12:26:20] Category: lower_body
+[12:26:20] Replicate client created
+[12:26:20] Opening files...
+[12:26:20] Calling catvton-flux API...
+[12:26:20] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[12:26:22] ERROR: ReplicateError Details:
+title: Input validation failed
+status: 422
+detail: - input: hf_token is required
+
+[12:26:22] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 873, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 46, in run
+    prediction = client.predictions.create(
+        version=version_id, input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\prediction.py", line 497, in create
+    resp = self._client._request("POST", "/v1/predictions", json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+title: Input validation failed
+status: 422
+detail: - input: hf_token is required
+
+
+[12:26:47] ============================================================
+[12:26:47] catvton-flux Function Called
+[12:26:47] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[12:26:47] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[12:26:47] Category: lower_body
+[12:26:47] Replicate client created
+[12:26:47] Opening files...
+[12:26:47] Calling catvton-flux API...
+[12:26:47] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[12:26:50] ERROR: ReplicateError Details:
+title: Input validation failed
+status: 422
+detail: - input: hf_token is required
+
+[12:26:50] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 873, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 46, in run
+    prediction = client.predictions.create(
+        version=version_id, input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\prediction.py", line 497, in create
+    resp = self._client._request("POST", "/v1/predictions", json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+title: Input validation failed
+status: 422
+detail: - input: hf_token is required
+
+
+[12:26:50] ============================================================
+[12:26:50] catvton-flux Function Called
+[12:26:50] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[12:26:50] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[12:26:50] Category: lower_body
+[12:26:50] Replicate client created
+[12:26:50] Opening files...
+[12:26:50] Calling catvton-flux API...
+[12:26:50] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[12:26:53] ERROR: ReplicateError Details:
+title: Input validation failed
+status: 422
+detail: - input: hf_token is required
+
+[12:26:53] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 873, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 46, in run
+    prediction = client.predictions.create(
+        version=version_id, input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\prediction.py", line 497, in create
+    resp = self._client._request("POST", "/v1/predictions", json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 89, in _request
+    _raise_for_status(resp)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 407, in _raise_for_status
+    raise ReplicateError.from_response(resp)
+replicate.exceptions.ReplicateError: ReplicateError Details:
+title: Input validation failed
+status: 422
+detail: - input: hf_token is required
+
+
+[12:37:51] ============================================================
+[12:37:51] catvton-flux Function Called
+[12:37:51] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[12:37:51] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[12:37:51] Category: lower_body
+[12:37:51] Replicate client created
+[12:37:51] Opening files...
+[12:37:51] Calling catvton-flux API...
+[12:37:51] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[12:37:56] ERROR: 403 Client Error. (Request ID: Root=1-6a378dca-37c09b207a9ed0b8724913cd;af2fd490-9d9b-47c3-b83e-e315f72f9087)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+[12:37:56] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 879, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 81, in run
+    raise ModelError(prediction)
+replicate.exceptions.ModelError: 403 Client Error. (Request ID: Root=1-6a378dca-37c09b207a9ed0b8724913cd;af2fd490-9d9b-47c3-b83e-e315f72f9087)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+
+[12:37:56] ============================================================
+[12:37:56] catvton-flux Function Called
+[12:37:56] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[12:37:56] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\90fa8a2c73d8474c9b237a78af8d7619.jpg (exists: True)
+[12:37:56] Category: lower_body
+[12:37:56] Replicate client created
+[12:37:56] Opening files...
+[12:37:56] Calling catvton-flux API...
+[12:37:56] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[12:38:01] ERROR: 403 Client Error. (Request ID: Root=1-6a378dcf-2c1f146c252352ac5b2a947a;942dd2dd-fb71-493d-b6ee-7748eedfb960)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+[12:38:01] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 879, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 81, in run
+    raise ModelError(prediction)
+replicate.exceptions.ModelError: 403 Client Error. (Request ID: Root=1-6a378dcf-2c1f146c252352ac5b2a947a;942dd2dd-fb71-493d-b6ee-7748eedfb960)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+
+[12:41:34] ============================================================
+[12:41:34] catvton-flux Function Called
+[12:41:34] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[12:41:34] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\a5492686be4847db84599bdad0560b82.jpg (exists: True)
+[12:41:34] Category: lower_body
+[12:41:34] Replicate client created
+[12:41:34] Opening files...
+[12:41:34] Calling catvton-flux API...
+[12:41:34] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[12:42:59] ERROR: 403 Client Error. (Request ID: Root=1-6a378efa-38f06f0f48cebd1d4aca8125;c6438666-8a07-41df-9528-f6b3cda6c33a)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+[12:42:59] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 879, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 81, in run
+    raise ModelError(prediction)
+replicate.exceptions.ModelError: 403 Client Error. (Request ID: Root=1-6a378efa-38f06f0f48cebd1d4aca8125;c6438666-8a07-41df-9528-f6b3cda6c33a)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+
+[12:42:59] ============================================================
+[12:42:59] catvton-flux Function Called
+[12:42:59] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[12:42:59] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\a5492686be4847db84599bdad0560b82.jpg (exists: True)
+[12:42:59] Category: lower_body
+[12:42:59] Replicate client created
+[12:42:59] Opening files...
+[12:42:59] Calling catvton-flux API...
+[12:42:59] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[12:43:05] ERROR: 403 Client Error. (Request ID: Root=1-6a378eff-6ead432c303c2154203f7d75;304a60a2-0f96-456f-8bf4-1cbc784de54d)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+[12:43:05] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 879, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 81, in run
+    raise ModelError(prediction)
+replicate.exceptions.ModelError: 403 Client Error. (Request ID: Root=1-6a378eff-6ead432c303c2154203f7d75;304a60a2-0f96-456f-8bf4-1cbc784de54d)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+
+[15:09:25] ============================================================
+[15:09:25] catvton-flux Function Called
+[15:09:25] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[15:09:25] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\a5492686be4847db84599bdad0560b82.jpg (exists: True)
+[15:09:25] Category: lower_body
+[15:09:25] Replicate client created
+[15:09:25] Opening files...
+[15:09:25] Calling catvton-flux API...
+[15:09:25] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:10:19] ERROR: 403 Client Error. (Request ID: Root=1-6a37b182-00baaf47189ed9042a1b2bb9;3d75147d-ed10-4fba-a3d7-fb1d65cb8e68)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+[15:10:19] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 996, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 81, in run
+    raise ModelError(prediction)
+replicate.exceptions.ModelError: 403 Client Error. (Request ID: Root=1-6a37b182-00baaf47189ed9042a1b2bb9;3d75147d-ed10-4fba-a3d7-fb1d65cb8e68)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+
+[15:10:19] ============================================================
+[15:10:19] catvton-flux Function Called
+[15:10:19] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[15:10:19] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\a5492686be4847db84599bdad0560b82.jpg (exists: True)
+[15:10:19] Category: lower_body
+[15:10:19] Replicate client created
+[15:10:19] Opening files...
+[15:10:19] Calling catvton-flux API...
+[15:10:19] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:10:26] ERROR: 403 Client Error. (Request ID: Root=1-6a37b189-7a7aed870291caed0853add8;6a903b5b-2027-450f-89b1-dc28c699d2ac)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+[15:10:26] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 996, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 81, in run
+    raise ModelError(prediction)
+replicate.exceptions.ModelError: 403 Client Error. (Request ID: Root=1-6a37b189-7a7aed870291caed0853add8;6a903b5b-2027-450f-89b1-dc28c699d2ac)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+
+[15:13:38] ============================================================
+[15:13:38] catvton-flux Function Called
+[15:13:38] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[15:13:38] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[15:13:38] Category: lower_body
+[15:13:38] Replicate client created
+[15:13:38] Opening files...
+[15:13:38] Calling catvton-flux API...
+[15:13:38] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:15:06] ERROR: 403 Client Error. (Request ID: Root=1-6a37b2a2-302acbc91f3bb23d0ebc1043;b12a7403-1add-4787-b7ce-b9409fad006a)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+[15:15:06] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 996, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 81, in run
+    raise ModelError(prediction)
+replicate.exceptions.ModelError: 403 Client Error. (Request ID: Root=1-6a37b2a2-302acbc91f3bb23d0ebc1043;b12a7403-1add-4787-b7ce-b9409fad006a)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+
+[15:15:06] ============================================================
+[15:15:06] catvton-flux Function Called
+[15:15:06] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[15:15:06] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[15:15:06] Category: lower_body
+[15:15:06] Replicate client created
+[15:15:06] Opening files...
+[15:15:06] Calling catvton-flux API...
+[15:15:06] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:15:14] ERROR: 403 Client Error. (Request ID: Root=1-6a37b2aa-61fb423f36cd1a48783ccb71;7c1f17f6-47b7-4912-9b4c-74b6369e947a)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+[15:15:14] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 996, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 81, in run
+    raise ModelError(prediction)
+replicate.exceptions.ModelError: 403 Client Error. (Request ID: Root=1-6a37b2aa-61fb423f36cd1a48783ccb71;7c1f17f6-47b7-4912-9b4c-74b6369e947a)
+
+Cannot access gated repo for url http://hermes.services.svc.cluster.local/huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/model_index.json.
+Access to model black-forest-labs/FLUX.1-dev is restricted and you are not in the authorized list. Visit https://huggingface.co/black-forest-labs/FLUX.1-dev to ask for access.
+
+[15:20:19] ============================================================
+[15:20:19] catvton-flux Function Called
+[15:20:19] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[15:20:19] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[15:20:19] Category: lower_body
+[15:20:19] Replicate client created
+[15:20:19] Opening files...
+[15:20:19] Calling catvton-flux API...
+[15:20:19] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:21:34] Output received: <class 'list'>
+[15:21:34] Output URL: https://replicate.delivery/yhqm/tdhNvUt09roPLx6L6eZKmYDIn9pYUtZkxYyTV9KC8lFTMrYLA/try.png
+[15:21:35] Downloaded 343600 bytes
+[15:21:35] SUCCESS! Image generated (458136 chars)
+[15:22:48] ============================================================
+[15:22:48] catvton-flux Function Called
+[15:22:48] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[15:22:48] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[15:22:48] Category: lower_body
+[15:22:48] Replicate client created
+[15:22:48] Opening files...
+[15:22:48] Calling catvton-flux API...
+[15:22:48] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:23:09] Output received: <class 'list'>
+[15:23:09] Output URL: https://replicate.delivery/yhqm/IZSjnPuYyfzrailFI5euWRG1FVeitKTuhen6fYMoz3pkQzK2C/try.png
+[15:23:10] Downloaded 412909 bytes
+[15:23:10] SUCCESS! Image generated (550548 chars)
+[15:23:22] ============================================================
+[15:23:22] catvton-flux Function Called
+[15:23:22] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[15:23:22] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[15:23:22] Category: lower_body
+[15:23:22] Replicate client created
+[15:23:22] Opening files...
+[15:23:22] Calling catvton-flux API...
+[15:23:22] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:23:42] Output received: <class 'list'>
+[15:23:42] Output URL: https://replicate.delivery/yhqm/iCLnXDN9hdL8A5GfvWxPb6L6cqG6aqPhnLRs9kBxfSglaWxWA/try.png
+[15:23:43] Downloaded 412909 bytes
+[15:23:43] SUCCESS! Image generated (550548 chars)
+[15:24:58] ============================================================
+[15:24:58] catvton-flux Function Called
+[15:24:58] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[15:24:58] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[15:24:58] Category: lower_body
+[15:24:58] Replicate client created
+[15:24:58] Opening files...
+[15:24:58] Calling catvton-flux API...
+[15:24:58] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:25:14] Output received: <class 'list'>
+[15:25:14] Output URL: https://replicate.delivery/yhqm/qJGHte6MDepfiIERAbvXZ4NfTMPobNaW19P7lzRNHf1JgzK2C/try.png
+[15:25:15] Downloaded 343600 bytes
+[15:25:15] SUCCESS! Image generated (458136 chars)
+[15:28:01] ============================================================
+[15:28:01] catvton-flux Function Called
+[15:28:01] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[15:28:01] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[15:28:01] Category: lower_body
+[15:28:01] Replicate client created
+[15:28:01] Generated lower-body mask: C:\Users\AKHILR~1\AppData\Local\Temp\tmprfumdx41_mask.png (1024x1024, region y=460-972)
+[15:28:01] Opening files...
+[15:28:01] Calling catvton-flux API...
+[15:28:01] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:29:15] Output received: <class 'list'>
+[15:29:15] Output URL: https://replicate.delivery/yhqm/59rPNMevZIwPeUvBu585PLxIBsGGSepemZAcJMHTdycIfzK2C/try.png
+[15:29:16] Downloaded 362016 bytes
+[15:29:16] SUCCESS! Image generated (482688 chars)
+[15:31:26] ============================================================
+[15:31:26] catvton-flux Function Called
+[15:31:26] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[15:31:26] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[15:31:26] Category: lower_body
+[15:31:26] Replicate client created
+[15:31:26] Generated lower-body mask: C:\Users\AKHILR~1\AppData\Local\Temp\tmpxhnu1k80_mask.png (1024x1024, region y=460-972)
+[15:31:26] Opening files...
+[15:31:26] Calling catvton-flux API...
+[15:31:26] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:32:44] Output received: <class 'list'>
+[15:32:44] Output URL: https://replicate.delivery/yhqm/oiKx0xj08b48NVW8swhaldhq3A6FFhkJdqwnYwZSkHPxoVsF/try.png
+[15:32:45] Downloaded 421105 bytes
+[15:32:45] SUCCESS! Image generated (561476 chars)
+[15:33:42] ============================================================
+[15:33:42] catvton-flux Function Called
+[15:33:42] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[15:33:42] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[15:33:42] Category: lower_body
+[15:33:42] Replicate client created
+[15:33:42] Generated lower-body mask: C:\Users\AKHILR~1\AppData\Local\Temp\tmpj92sh1rl_mask.png (1024x1024, region y=460-972)
+[15:33:42] Opening files...
+[15:33:42] Calling catvton-flux API...
+[15:33:42] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:34:01] Output received: <class 'list'>
+[15:34:01] Output URL: https://replicate.delivery/yhqm/XGag5uLhQuqaD9kyOqlT7pdQ045VuAhPjfOiiTgwJnkISrYLA/try.png
+[15:34:03] Downloaded 421105 bytes
+[15:34:03] SUCCESS! Image generated (561476 chars)
+[15:37:09] ============================================================
+[15:37:09] catvton-flux Function Called
+[15:37:09] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[15:37:09] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[15:37:09] Category: lower_body
+[15:37:09] Replicate client created
+[15:37:09] Generated lower-body mask: C:\Users\AKHILR~1\AppData\Local\Temp\tmpzh07urc4_mask.png (1024x1024, region y=460-972)
+[15:37:09] Opening files...
+[15:37:09] Calling catvton-flux API...
+[15:37:09] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:38:20] Output received: <class 'list'>
+[15:38:20] Output URL: https://replicate.delivery/yhqm/4IOmWwvkeegE4UfjCq1w7SGIeA2AOwDHfxM5P0AhxGeGFqVsF/try.png
+[15:38:21] Downloaded 363769 bytes
+[15:38:21] SUCCESS! Image generated (485028 chars)
+[15:38:48] ============================================================
+[15:38:48] catvton-flux Function Called
+[15:38:48] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[15:38:48] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[15:38:48] Category: lower_body
+[15:38:48] Replicate client created
+[15:38:48] Generated lower-body mask: C:\Users\AKHILR~1\AppData\Local\Temp\tmpcf240466_mask.png (1024x1024, region y=460-972)
+[15:38:48] Opening files...
+[15:38:48] Calling catvton-flux API...
+[15:38:48] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:39:03] Output received: <class 'list'>
+[15:39:03] Output URL: https://replicate.delivery/yhqm/1FtndTcDeMWIEycjOvMF1MELAonum2yABTmD1oB9bDBfoWxWA/try.png
+[15:39:04] Downloaded 422714 bytes
+[15:39:04] SUCCESS! Image generated (563620 chars)
+[15:39:39] ============================================================
+[15:39:39] catvton-flux Function Called
+[15:39:39] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[15:39:39] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[15:39:39] Category: lower_body
+[15:39:39] Replicate client created
+[15:39:39] Generated lower-body mask: C:\Users\AKHILR~1\AppData\Local\Temp\tmppsck8kzf_mask.png (1024x1024, region y=460-972)
+[15:39:39] Opening files...
+[15:39:39] Calling catvton-flux API...
+[15:39:39] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:39:54] Output received: <class 'list'>
+[15:39:54] Output URL: https://replicate.delivery/yhqm/3LYZSYKZ41KVGl771f4B2EYFbEzUKmr7ueF5CwAoH2BxpWxWA/try.png
+[15:39:55] Downloaded 422714 bytes
+[15:39:55] SUCCESS! Image generated (563620 chars)
+[15:52:49] ============================================================
+[15:52:49] catvton-flux Function Called
+[15:52:49] Mannequin: C:\Users\AKHILR~1\AppData\Local\Temp\tmpxfwy5jhw.png (exists: True)
+[15:52:49] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[15:52:49] Category: lower_body
+[15:52:49] Replicate client created
+[15:52:49] Generated lower-body mask: C:\Users\AKHILR~1\AppData\Local\Temp\tmpe7qhyjac_mask.png (768x1024, region y=460-972)
+[15:52:49] Opening files...
+[15:52:49] Calling catvton-flux API...
+[15:52:49] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:54:43] Output received: <class 'list'>
+[15:54:43] Output URL: https://replicate.delivery/yhqm/vBvJnMx6vV4wN1x9klMmLyVYe0Vc5tkmEapl9CmYF2k1brYLA/try.png
+[15:54:44] Downloaded 364299 bytes
+[15:54:45] SUCCESS! Image generated (485732 chars)
+[15:55:50] ============================================================
+[15:55:50] catvton-flux Function Called
+[15:55:50] Mannequin: C:\Users\AKHILR~1\AppData\Local\Temp\tmp8yuidout.png (exists: True)
+[15:55:50] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[15:55:50] Category: lower_body
+[15:55:50] Replicate client created
+[15:55:50] Generated lower-body mask: C:\Users\AKHILR~1\AppData\Local\Temp\tmp6m9cr9ov_mask.png (768x1024, region y=460-972)
+[15:55:50] Opening files...
+[15:55:50] Calling catvton-flux API...
+[15:55:50] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[15:56:57] ERROR: The read operation timed out
+[15:56:57] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 136, in handle_request
+    raise exc
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+        self.READ_NUM_BYTES, timeout=timeout
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_backends\sync.py", line 126, in read
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 1014, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=300  # 5 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 46, in run
+    prediction = client.predictions.create(
+        version=version_id, input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\prediction.py", line 497, in create
+    resp = self._client._request("POST", "/v1/predictions", json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 88, in _request
+    resp = self._client.request(method, path, **kwargs)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 293, in handle_request
+    response = self._wrapped_transport.handle_request(request)  # type: ignore
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout: The read operation timed out
+
+[16:01:43] ============================================================
+[16:01:43] catvton-flux Function Called
+[16:01:43] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[16:01:43] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[16:01:43] Category: lower_body
+[16:01:43] Replicate client created
+[16:01:43] Generated lower-body mask: C:\Users\AKHILR~1\AppData\Local\Temp\tmp6kkfxra__mask.png (1024x1024, region y=460-972)
+[16:01:43] Opening files...
+[16:01:43] Calling catvton-flux API...
+[16:01:43] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[16:02:52] ERROR: The read operation timed out
+[16:02:52] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 136, in handle_request
+    raise exc
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+        self.READ_NUM_BYTES, timeout=timeout
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_backends\sync.py", line 126, in read
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 1014, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=600  # 10 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 46, in run
+    prediction = client.predictions.create(
+        version=version_id, input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\prediction.py", line 497, in create
+    resp = self._client._request("POST", "/v1/predictions", json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 88, in _request
+    resp = self._client.request(method, path, **kwargs)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 293, in handle_request
+    response = self._wrapped_transport.handle_request(request)  # type: ignore
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout: The read operation timed out
+
+[16:02:52] ============================================================
+[16:02:52] catvton-flux Function Called
+[16:02:52] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\male_base.png (exists: True)
+[16:02:52] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[16:02:52] Category: lower_body
+[16:02:52] Replicate client created
+[16:02:52] Generated lower-body mask: C:\Users\AKHILR~1\AppData\Local\Temp\tmp91g37yo__mask.png (1024x1024, region y=460-972)
+[16:02:52] Opening files...
+[16:02:52] Calling catvton-flux API...
+[16:02:52] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[16:03:05] Output received: <class 'list'>
+[16:03:05] Output URL: https://replicate.delivery/yhqm/06Bv0TrvVjYFBVwiPyiGLfsTeeQNlB8OesCOVoqmJVDEe3K2C/try.png
+[16:03:07] Downloaded 422836 bytes
+[16:03:07] SUCCESS! Image generated (563784 chars)
+[16:13:46] ============================================================
+[16:13:46] catvton-flux Function Called
+[16:13:46] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[16:13:46] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[16:13:46] Category: lower_body
+[16:13:46] Replicate client created
+[16:13:46] Generated lower-body mask: C:\Users\AKHILR~1\AppData\Local\Temp\tmprdhct9xq_mask.png (1024x1024, region y=460-972)
+[16:13:46] Opening files...
+[16:13:46] Calling catvton-flux API...
+[16:13:46] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[16:14:51] ERROR: The read operation timed out
+[16:14:51] Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 136, in handle_request
+    raise exc
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_sync\http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+        self.READ_NUM_BYTES, timeout=timeout
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_backends\sync.py", line 126, in read
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\services\gemini_service.py", line 1014, in catvton_flux_tryon
+    output = client.run(
+        "mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958",
+        input=input_data,
+        timeout=600  # 10 minutes timeout for the entire operation
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 175, in run
+    return run(self, ref, input, use_file_output=use_file_output, **params)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\run.py", line 46, in run
+    prediction = client.predictions.create(
+        version=version_id, input=input or {}, **params
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\prediction.py", line 497, in create
+    resp = self._client._request("POST", "/v1/predictions", json=body, **extras)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 88, in _request
+    resp = self._client.request(method, path, **kwargs)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\replicate\client.py", line 293, in handle_request
+    response = self._wrapped_transport.handle_request(request)  # type: ignore
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Akhil Raja\AppData\Local\Programs\Python\Python314\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout: The read operation timed out
+
+[16:14:51] ============================================================
+[16:14:51] catvton-flux Function Called
+[16:14:51] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[16:14:51] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[16:14:51] Category: lower_body
+[16:14:51] Replicate client created
+[16:14:51] Generated lower-body mask: C:\Users\AKHILR~1\AppData\Local\Temp\tmpbxx95vxc_mask.png (1024x1024, region y=460-972)
+[16:14:51] Opening files...
+[16:14:51] Calling catvton-flux API...
+[16:14:51] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[16:15:07] Output received: <class 'list'>
+[16:15:07] Output URL: https://replicate.delivery/yhqm/YrdotoEW1DZ1BhXxVO4Lzl9DBrvBeIM7YeCRiAPD64TyKXxWA/try.png
+[16:15:08] Downloaded 362459 bytes
+[16:15:08] SUCCESS! Image generated (483280 chars)
+[16:19:15] ============================================================
+[16:19:15] catvton-flux Function Called
+[16:19:15] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[16:19:15] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[16:19:15] Category: lower_body
+[16:19:15] Replicate client created
+[16:19:15] Resized mannequin to 576x768: C:\Users\AKHILR~1\AppData\Local\Temp\tmpj49sf14l_resized.png
+[16:19:15] Resized cloth to 576x768: C:\Users\AKHILR~1\AppData\Local\Temp\tmpn1c1op67_resized.png
+[16:19:15] Generated lower-body mask: C:\Users\AKHILR~1\AppData\Local\Temp\tmp6olwp81u_mask.png (576x768, region y=345-729)
+[16:19:15] Opening files...
+[16:19:15] Calling catvton-flux API...
+[16:19:15] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[16:20:28] Output received: <class 'list'>
+[16:20:28] Output URL: https://replicate.delivery/yhqm/Wa1XHgFPVw7pAdNMjWa4xwLex6Sp2vDhed1g4QqGZlh0PXxWA/try.png
+[16:20:29] Downloaded 365140 bytes
+[16:20:29] SUCCESS! Image generated (486856 chars)
+[16:22:25] ============================================================
+[16:22:25] catvton-flux Function Called
+[16:22:25] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[16:22:25] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[16:22:25] Category: lower_body
+[16:22:25] Replicate client created
+[16:22:25] Resized mannequin to 576x768: C:\Users\AKHILR~1\AppData\Local\Temp\tmpdkkjj7k4_resized.png
+[16:22:25] Resized cloth to 576x768: C:\Users\AKHILR~1\AppData\Local\Temp\tmpol0xaran_resized.png
+[16:22:25] Generated lower-body mask: C:\Users\AKHILR~1\AppData\Local\Temp\tmpgvd82y2__mask.png (576x768, region y=345-729)
+[16:22:25] Opening files...
+[16:22:25] Calling catvton-flux API...
+[16:22:25] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[16:23:35] Output received: <class 'list'>
+[16:23:35] Output URL: https://replicate.delivery/yhqm/0ZztTfbRi10ac6ybUeODGSi0zqdvIREW01g6aTbnTQVvSXxWA/try.png
+[16:23:37] Downloaded 365140 bytes
+[16:23:37] SUCCESS! Image generated (486856 chars)
+[16:25:04] ============================================================
+[16:25:04] catvton-flux Function Called
+[16:25:04] Mannequin: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\models\female_base.png (exists: True)
+[16:25:04] Cloth: C:\Users\Akhil Raja\Downloads\nepal-thrift1-main\static\uploads\31898db6dfb349f99ca3964a7d6d45e9.jpg (exists: True)
+[16:25:04] Category: lower_body
+[16:25:04] Replicate client created
+[16:25:04] Resized mannequin to 576x768: C:\Users\AKHILR~1\AppData\Local\Temp\tmp28kjgzuo_resized.png
+[16:25:04] Resized cloth to 576x768: C:\Users\AKHILR~1\AppData\Local\Temp\tmphfpgq0kc_resized.png
+[16:25:04] Generated lower-body mask: C:\Users\AKHILR~1\AppData\Local\Temp\tmpojkmfgd1_mask.png (576x768, region y=345-729)
+[16:25:04] Opening files...
+[16:25:04] Calling catvton-flux API...
+[16:25:04] Model: mmezhov/catvton-flux:cc41d1b963023987ed2ddf26e9264efcc96ee076640115c303f95b0010f6a958
+[16:25:18] Output received: <class 'list'>
+[16:25:18] Output URL: https://replicate.delivery/yhqm/pr1Qfg8RIDTHRKm9qlW1P4Kuj6u4Lc61KvkDeD2DWHOVUXxWA/try.png
+[16:25:19] Downloaded 365140 bytes
+[16:25:19] SUCCESS! Image generated (486856 chars)
